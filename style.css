@@ -1,0 +1,297 @@
+/* ======== ESTILO GERAL: Estilo minimalista ARTCOM LTDA ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    /* Fontes minimalistas e legíveis que remetem ao estilo das imagens */
+    font-family: 'Roboto', sans-serif; 
+    line-height: 1.6;
+    background-color: #ffffff; /* Fundo totalmente branco */
+    color: #333;
+}
+
+/* Container do Conteúdo Principal */
+.main-container {
+    max-width: 900px; /* Largura ligeiramente menor para simular o layout */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    margin: 50px 0;
+    padding-top: 20px; /* Espaço para o scroll-to */
+}
+
+p {
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+/* ======================================================= */
+/* =========== HEADER E NAVEGAÇÃO: ESTILO ARTCOM ========= */
+/* ======================================================= */
+
+header {
+    background-color: #000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif; /* Fonte diferenciada para logo */
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.logo-ltd {
+    font-size: 0.8rem;
+    margin-left: 2px;
+}
+
+.user-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Impact', sans-serif; /* fonte forte e marcante */
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.user-links a:hover {
+    color: #ccc;
+}
+
+/* Barra de Navegação de Tópicos (Abaixo do Header) */
+nav {
+    background-color: white;
+    border-top: 1px solid #111;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #333;
+    padding: 5px 15px;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+nav a:hover {
+    color: #c0392b; /* Cor de destaque (vermelho/vinho) */
+    /* text-decoration: underline; */
+}
+
+.logo-img {
+    height: 75px; /* ajuste conforme necessário */
+    width: auto;
+}
+
+/* ======================================================= */
+/* =========== BANNER CARTUNESCO (SIMULADO) ============== */
+/* ======================================================= */
+
+.full-width-banner {
+    width: 100%;
+    background-color: #f0f0f0; /* Um fundo neutro caso a imagem não cubra tudo */
+    min-height: 400px; /* Altura mínima para o banner */
+    display: flex; /* Usamos flexbox para centralizar o conteúdo (a imagem) */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    padding: 20px 0; /* Padding para não "colar" nas bordas */
+    margin-bottom: 30px;
+}
+
+.banner-centralized-img {
+    max-width: 100%; /* Garante que a imagem não ultrapasse a largura do contêiner */
+    height: auto; /* Mantém a proporção da imagem */
+    display: block; /* Remove espaço extra abaixo da imagem */
+    border-radius: 0px; /* Se desejar bordas arredondadas, ajuste aqui */
+}
+
+/* Media Query para responsividade do banner */
+@media (max-width: 768px) {
+    .full-width-banner {
+        padding: 10px 0; /* Ajuste o padding para telas menores */
+    }
+    /* O .banner-centralized-img já é responsivo com max-width: 100% */
+}
+
+
+
+/* ======================================================= */
+/* =========== ESTILOS DE CONTEÚDO (ARTCOM) ============== */
+/* ======================================================= */
+
+/* TÍTULOS COM BARRA VERTICAL */
+h2 {
+    /* O estilo da barra vertical é dado pelo conteúdo do HTML ( | 1. Título) e o estilo de fonte */
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 25px;
+    margin-top: 40px;
+    /* Linha vertical simulada com a fonte no HTML. Caso quisesse CSS puro: */
+    /* border-left: 5px solid #000;
+    padding-left: 15px;
+    font-size: 1.8rem; */
+}
+
+h3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #111;
+    margin-top: 25px;
+}
+
+/* DESTAQUES (Citações) */
+blockquote {
+    border-left: 4px solid #333; /* Cor da barra mais neutra */
+    padding-left: 15px;
+    margin: 20px 0;
+    color: #555;
+    font-style: italic;
+    font-size: 1.05rem;
+}
+
+ul {
+    margin: 10px 0 20px 25px;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Estilos da Tabela (Seção 3) - Mantidos do estilo anterior, mas harmonizados */
+#sec3 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+}
+#sec3 th, #sec3 td {
+    border: 1px solid #eee;
+    padding: 12px 15px;
+    text-align: left;
+}
+#sec3 th {
+    background-color: #f7f7f7;
+    color: #333;
+    font-weight: 700;
+}
+#sec3 tr:nth-child(even) {
+    background-color: #fcfcfc;
+}
+
+/* RODAPÉ */
+
+#sec4 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+}
+#sec4 th, #sec4 td {
+    border: 1px solid #eee;
+    padding: 12px 15px;
+    text-align: left;
+}
+#sec4 th {
+    background-color: #f7f7f7;
+    color: #333;
+    font-weight: 700;
+}
+#sec4 tr:nth-child(even) {
+    background-color: #fcfcfc;
+}
+
+
+/* Media Query para responsividade geral */
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .user-links {
+        margin-top: 10px;
+    }
+    nav a {
+        font-size: 0.9rem;
+        padding: 5px 8px;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+.tema-img {
+  display: block;
+  max-width: 70%;
+  height: auto;
+  margin: 20px auto 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.tema-img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+.tabela-educacao-crime {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.tabela-educacao-crime th,
+.tabela-educacao-crime td {
+  border: 1px solid #ddd;
+  padding: 12px 8px;
+  text-align: left;
+}
+
+.tabela-educacao-crime thead th {
+  background-color: #f5f5f5;
+  font-weight: 700;
+}
+
+.tabela-educacao-crime tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+/* ======== RODAPÉ ======== */
+footer {
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 8px;
+}
